@@ -1,13 +1,11 @@
 import { Page, Locator } from '@playwright/test';
 
 export class AddEmployeePage {
-  private readonly page: Page;
   private readonly firstNameInput: Locator;
   private readonly lastNameInput: Locator;
   private readonly saveButton: Locator;
 
   constructor(page: Page) {
-    this.page = page;
     this.firstNameInput = page.getByPlaceholder('First Name');
     this.lastNameInput = page.getByPlaceholder('Last Name');
     this.saveButton = page.getByRole('button', { name: 'Save' });
